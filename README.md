@@ -8,6 +8,6 @@ Pages:
 - `privacy.html` - App Store privacy policy page
 - `support.html` - support page
 - `styles.css` - shared styling
-- `_redirects` - short marketing links (/get, /s, /qr, /tiktok, /ig, /yt); needs Cloudflare, GitHub Pages ignores it
+- `_redirects` - short marketing links (/get, /s, /qr, /tiktok, /ig, /fb, /yt, /reddit); needs Cloudflare, GitHub Pages ignores it
 
 Support email: `support@brainunlock.app`.

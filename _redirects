@@ -1,8 +1,10 @@
-# Short links for marketing. Each "ct" shows up as its own campaign in
-# App Store Connect > App Analytics once "pt" (provider token) is added.
-/get      https://apps.apple.com/app/id6765552080?ct=get&mt=8     302
-/s        https://apps.apple.com/app/id6765552080?ct=share&mt=8   302
-/qr       https://apps.apple.com/app/id6765552080?ct=qr&mt=8      302
-/tiktok   https://apps.apple.com/app/id6765552080?ct=tiktok&mt=8  302
-/ig       https://apps.apple.com/app/id6765552080?ct=instagram&mt=8  302
-/yt       https://apps.apple.com/app/id6765552080?ct=youtube&mt=8 302
+# Short marketing links. Each "ct" is its own campaign in App Store Connect >
+# Analytics > Campaigns (a campaign shows once 5 people install from it).
+/get     https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=get&mt=8 302
+/s       https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=share&mt=8 302
+/qr      https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=qr&mt=8 302
+/tiktok  https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=tiktok&mt=8 302
+/ig      https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=instagram&mt=8 302
+/fb      https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=facebook&mt=8 302
+/yt      https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=youtube&mt=8 302
+/reddit  https://apps.apple.com/app/apple-store/id6765552080?pt=128813290&ct=reddit&mt=8 302
