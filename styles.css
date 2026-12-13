@@ -338,7 +338,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Challenges — slab cards in the app's category colors */
 .challenge-grid { display: grid; grid-template-columns: 1fr; gap: 1.2rem; }
 @media (min-width: 620px) { .challenge-grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 980px) { .challenge-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 980px) { .challenge-grid { grid-template-columns: repeat(5, 1fr); } }
 .ch-card {
   background: var(--paper); border: 2.5px solid var(--slab, var(--indigo)); border-radius: var(--r-lg);
   box-shadow: var(--slab-off) var(--slab-off) 0 0 var(--slab, var(--indigo));
@@ -348,6 +348,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ch-card:nth-child(2) { --slab: var(--violet); }
 .ch-card:nth-child(3) { --slab: var(--gold-2); }
 .ch-card:nth-child(4) { --slab: var(--green); }
+.ch-card:nth-child(5) { --slab: #0d9488; }
 .ch-card:hover { transform: translate(-2px, -2px); box-shadow: calc(var(--slab-off) + 2px) calc(var(--slab-off) + 2px) 0 0 var(--slab); }
 .ch-art { height: 120px; border-radius: var(--r); background: var(--cream); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 1rem; overflow: hidden; }
 .ch-card h3 { margin-bottom: 0.4rem; }
@@ -360,8 +361,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .setcard { width: 34px; height: 50px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; display: grid; place-items: center; box-shadow: var(--shadow-sm); }
 .setcard svg { width: 20px; height: 20px; }
 .ch-art-path { padding: 8px 12px; }
-.ch-art-memory { display: grid; grid-template-columns: repeat(3, 26px); grid-auto-rows: 26px; gap: 7px; }
-.mtile { border-radius: 7px; background: var(--paper); border: 1px solid var(--line); }
+.ch-art-memory { display: grid; grid-template-columns: repeat(3, 26px); grid-auto-rows: 26px; align-content: center; gap: 7px; }
+.mtile { height: 26px; border-radius: 7px; background: var(--paper); border: 1px solid var(--line); }
 .mtile.on { background: var(--green); border-color: var(--green); box-shadow: 0 0 0 3px var(--green-tint); animation: mPulse 2.4s ease-in-out infinite; }
 .ch-art-memory .mtile.on:nth-child(3) { animation-delay: 0.4s; }
 .ch-art-memory .mtile.on:nth-child(5) { animation-delay: 0.8s; }
@@ -533,3 +534,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .form-note.ok { color: var(--green); font-weight: 600; }
 .form-note.err { color: var(--gold-2); font-weight: 600; }
+
+/* ── Keystone art + App Store QR ──────────────────────────────────────── */
+.ch-art-key { gap: 5px; }
+.ch-art-key span, .ch-art-key b { display: grid; place-items: center; width: 32px; height: 38px; border-radius: 9px; font-weight: 700; background: var(--paper); border: 1px solid var(--line); }
+.ch-art-key .off { opacity: 0.38; text-decoration: line-through; }
+.ch-art-key b { margin-left: 4px; background: #0d9488; border-color: #0d9488; color: #fff; }
+.qr { display: none; margin: 2rem auto 0; width: max-content; }
+.qr img { margin: 0 auto; padding: 10px; background: #fff; border: 1px solid var(--line); border-radius: var(--r); image-rendering: pixelated; }
+.qr figcaption { margin-top: 0.6rem; color: var(--ink-soft); font-size: 0.9rem; }
+@media (min-width: 900px) and (hover: hover) { .qr { display: block; } }

@@ -1,6 +1,6 @@
-# BrainUnlock Website
+# KEYN website
 
-Static GitHub Pages site for BrainUnlock.
+Static site for KEYN (getkeyn.app).
 
 Pages:
 
@@ -8,5 +8,6 @@ Pages:
 - `privacy.html` - App Store privacy policy page
 - `support.html` - support page
 - `styles.css` - shared styling
+- `_redirects` - short marketing links (/get, /s, /qr, /tiktok, /ig, /yt); needs Cloudflare, GitHub Pages ignores it
 
 Support email: `support@brainunlock.app`.
