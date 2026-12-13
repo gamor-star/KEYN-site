@@ -10,4 +10,4 @@ Pages:
 - `styles.css` - shared styling
 - `_redirects` - short marketing links (/get, /s, /qr, /tiktok, /ig, /fb, /yt, /reddit); needs Cloudflare, GitHub Pages ignores it
 
-Support email: `support@brainunlock.app`.
+Support email: `support@keynscreentime.com`.
