@@ -1,6 +1,6 @@
 # KEYN website
 
-Static site for KEYN (getkeyn.app).
+Static site for KEYN (keynscreentime.com).
 
 Pages:
 
