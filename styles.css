@@ -118,9 +118,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav {
   position: sticky; top: 0; z-index: 50;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  max-width: var(--maxw); margin: 0 auto;
-  padding: 0.8rem clamp(1.1rem, 4vw, 2.5rem);
-  background: rgba(251, 248, 241, 0.78);
+  --nav-pad: clamp(1.1rem, 4vw, 2.5rem);
+  padding: 0.8rem max(var(--nav-pad), calc((100% - var(--maxw)) / 2 + var(--nav-pad)));
+  background: rgba(251, 248, 241, 0.86);
   backdrop-filter: saturate(170%) blur(16px);
   -webkit-backdrop-filter: saturate(170%) blur(16px);
 }
@@ -128,10 +128,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .brand-icon { border-radius: 9px; box-shadow: var(--shadow-sm); }
 .brand-name { font-size: 1.08rem; }
 .nav-links { display: flex; gap: clamp(0.9rem, 2.5vw, 1.9rem); align-items: center; }
-.nav-links a { font-size: 0.95rem; font-weight: 500; color: var(--ink-soft); transition: color 0.18s; }
+.nav-links a { white-space: nowrap; font-size: 0.95rem; font-weight: 500; color: var(--ink-soft); transition: color 0.18s; }
 .nav-links a:hover { color: var(--ink); }
 .nav-links a[href^="#"] { display: none; }
-@media (min-width: 620px) { .nav-links a[href^="#"] { display: inline; } }
+@media (min-width: 780px) { .nav-links a[href^="#"] { display: inline; } }
 .nav-links .nav-cta {
   display: inline-flex; align-items: center;
   padding: 0.5rem 0.95rem; border-radius: var(--pill);
@@ -368,6 +368,42 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ch-art-memory .mtile.on:nth-child(5) { animation-delay: 0.8s; }
 @keyframes mPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
 
+/* ───────────────────────────── KEYN Family ─────────────────────────────
+   The app's own KEYN Family night (theme familyNight), so the page and the
+   screen read as one place. The phone runs off the bottom edge. */
+.family {
+  --night: #1f1a5e; --night-line: #332c80; --night-soft: #c7d2fe; --night-ring: #a5b4fc;
+  max-width: none; overflow: hidden; padding-bottom: 0;
+  background: var(--night); color: #fff; scroll-margin-top: 4rem;
+}
+.family-inner {
+  max-width: calc(var(--maxw) - 5rem); margin: 0 auto;
+  display: grid; grid-template-columns: 1fr; gap: clamp(2.4rem, 5vw, 4rem);
+}
+.family .kicker { color: var(--night-ring); }
+.family-lede { color: var(--night-soft); margin-top: 1rem; font-size: 1.1rem; max-width: 33rem; }
+.family-list { margin: 1.9rem 0 2rem; max-width: 33rem; }
+.family-list > div { padding: 1rem 0; border-top: 1px solid var(--night-line); }
+.family-list dt { font-weight: 700; font-size: 1.04rem; }
+.family-list dd { margin: 0.2rem 0 0; color: var(--night-soft); }
+.btn-night { background: #fff; color: var(--night); }
+.btn-night:hover { transform: translateY(-2px); background: #e0e7ff; }
+.btn-night:focus-visible { outline: 3px solid var(--night-ring); outline-offset: 3px; }
+.family-note { margin-top: 1rem; font-size: 0.92rem; color: var(--night-soft); }
+.family-phone { display: flex; justify-content: center; align-self: end; }
+.family-phone .shot {
+  width: min(80vw, 330px); border-radius: 50px 50px 0 0; border-bottom: 0;
+  aspect-ratio: 620 / 1130; margin-bottom: 0;
+  box-shadow: 0 0 0 2px #4a42a0, 0 -30px 120px -30px rgba(165, 180, 252, 0.35);
+}
+.family-phone .shot img { height: auto; }
+.family-phone .shot::after { border-radius: 54px 54px 0 0; }
+@media (min-width: 880px) {
+  .family-inner { grid-template-columns: 1.1fr 0.9fr; }
+  .family-copy { padding-bottom: clamp(3.2rem, 7vw, 5.8rem); }
+  .family-phone .shot { width: min(36vw, 385px); }
+}
+
 /* ───────── Dark-mode showcase (dual-theme story; real screenshots) ───────── */
 .showcase {
   max-width: none; position: relative; overflow: hidden;
@@ -500,7 +536,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; }
   .phone-front, .phone-back, .check-bar span, .ans-correct, .mtile.on { animation: none; }
-  .btn:hover, .flow-step:hover, .ch-card:hover, .slab:hover, .buyer-grid article:hover { transform: none; }
+  .btn:hover, .btn-night:hover, .flow-step:hover, .ch-card:hover, .slab:hover, .buyer-grid article:hover { transform: none; }
 }
 
 /* ── Feedback form (support page) ─────────────────────────────────────── */
